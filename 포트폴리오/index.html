@@ -1,0 +1,206 @@
+<!doctype html>
+<!-- 초안 / 가상 데이터: 프로젝트에 나오는 문의·지표·화면의 수치는 모두 연습용으로 지어낸 값입니다. 요구: 없는 경험·숫자 금지. 기반: 포트폴리오/카드_수요일.md, CLAUDE.md -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>운영 매니저 포트폴리오 | 웍큐 (초안)</title>
+<meta name="description" content="웍큐 운영 매니저의 포트폴리오 초안. 처리 결과의 검증과 기록이 약속대로 지켜지는지 관리합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F2F4F7; --sheet:#FFFFFF; --ink:#14213D; --mute:#58627A; --line:#C9D0DD; --seal:#C1272D;
+  --serif:"Nanum Myeongjo","Batang","AppleMyungjo",serif;
+  --sans:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:var(--seal)}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.page{max-width:960px;margin:0 auto;padding:0 24px}
+
+/* 위쪽 */
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;padding:24px 0;border-bottom:2px solid var(--ink)}
+.top b{font-family:var(--serif);font-size:20px;font-weight:800}
+.top span{color:var(--mute);font-size:14px}
+
+/* 한 줄 소개 */
+.intro{padding:72px 0 56px;position:relative}
+.intro h1{font-family:var(--serif);font-weight:800;font-size:clamp(30px,5.2vw,50px);line-height:1.38;letter-spacing:-.02em;max-width:17em}
+.intro p{margin-top:20px;color:var(--mute);max-width:36em}
+.intro .seal{position:absolute;right:0;top:56px}
+
+/* 도장 */
+.seal{display:inline-grid;place-items:center;width:84px;height:84px;border:3px solid var(--seal);border-radius:50%;color:var(--seal);font-family:var(--serif);font-weight:800;font-size:20px;line-height:1.2;text-align:center;transform:rotate(-9deg);background:transparent;box-shadow:inset 0 0 0 3px var(--paper),inset 0 0 0 4px var(--seal)}
+.seal.sm{width:64px;height:64px;font-size:16px;border-width:2px;box-shadow:inset 0 0 0 2px var(--sheet),inset 0 0 0 3px var(--seal)}
+@keyframes press{0%{opacity:0;transform:rotate(-9deg) scale(1.7)}60%{opacity:1;transform:rotate(-9deg) scale(.96)}100%{opacity:1;transform:rotate(-9deg) scale(1)}}
+.stamp-in{animation:press .5s cubic-bezier(.2,.8,.3,1) .25s both}
+
+/* 구역 */
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font-family:var(--serif);font-weight:800;font-size:26px;letter-spacing:-.01em;margin-bottom:6px}
+.lead{color:var(--mute);margin-bottom:28px;max-width:40em}
+
+/* 대표 프로젝트 빈 칸 */
+.slot{display:grid;place-items:center;gap:8px;min-height:180px;border:2px dashed var(--mute);background:transparent;text-align:center;padding:24px}
+.slot p{color:var(--mute)}
+.slot .seal{margin-bottom:4px}
+
+/* 프로젝트 기록부 */
+.ledger{background:var(--sheet);border:1px solid var(--line)}
+.entry{display:grid;grid-template-columns:260px 1fr;gap:0;border-top:1px solid var(--line)}
+.entry:first-child{border-top:0}
+.who{padding:28px 24px;border-right:1px solid var(--line);position:relative}
+.who .m{display:block;color:var(--mute);font-size:14px;margin-bottom:6px}
+.who h3{font-family:var(--serif);font-weight:800;font-size:20px;line-height:1.45;letter-spacing:-.01em}
+.who .seal{margin-top:20px}
+.what{padding:28px 28px 28px}
+dl{display:grid;grid-template-columns:96px 1fr;gap:14px 20px}
+dt{color:var(--mute);font-size:14px;font-weight:500;padding-top:2px}
+dd{max-width:38em}
+dd ul{list-style:none}
+dd li{padding-left:14px;position:relative;margin-bottom:4px}
+dd li::before{content:"";position:absolute;left:0;top:.82em;width:6px;height:1px;background:var(--ink)}
+.note{display:block;margin-top:6px;color:var(--mute);font-size:14px}
+.verdict{font-weight:500}
+
+/* 서비스 주소 / 연락처 */
+.addr{background:var(--ink);color:var(--paper);padding:28px;display:grid;gap:6px}
+.addr a{color:#fff;font-size:clamp(18px,3vw,26px);font-family:var(--serif);font-weight:700;word-break:break-all}
+.addr a:hover{color:#ffb4b4}
+.addr a:focus-visible{outline-color:#fff}
+.addr p{color:#C9D0DD;font-size:14px}
+.contact{display:grid;grid-template-columns:96px 1fr;gap:12px 20px;max-width:34em}
+.contact dd{color:var(--mute)}
+.fill{display:inline-block;min-width:12em;border-bottom:1px dashed var(--mute);color:var(--mute)}
+
+footer{padding:36px 0 56px;border-top:2px solid var(--ink);color:var(--mute);font-size:14px}
+
+@media (max-width:760px){
+  .intro{padding-top:48px}
+  .intro .seal{position:static;margin-top:24px}
+  .entry{grid-template-columns:1fr}
+  .who{border-right:0;border-bottom:1px solid var(--line)}
+  dl,.contact{grid-template-columns:1fr;gap:2px}
+  dd{margin-bottom:12px}
+}
+@media (prefers-reduced-motion:reduce){.stamp-in{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="top">
+  <b>웍큐</b>
+  <span>운영 매니저 포트폴리오 초안</span>
+</header>
+
+<main>
+<div class="intro">
+  <h1>AI가 처리한 결과가 약속대로 지켜졌는지 확인하고 기록하는 운영 매니저입니다.</h1>
+  <p>웍큐(AI 기반 서류·행정 반복업무 자동화 서비스)에서 처리 결과의 검증과 기록을 관리하고, 사용자 의견을 개선으로 잇고, 응대 매뉴얼·주간보고 같은 운영 체계를 만듭니다.</p>
+  <span class="seal stamp-in" aria-label="초안 도장">초안</span>
+</div>
+
+<section aria-labelledby="rep">
+  <h2 id="rep">대표 프로젝트</h2>
+  <p class="lead">가장 보여 주고 싶은 프로젝트 하나를 여기에 올립니다.</p>
+  <div class="slot">
+    <span class="seal sm" aria-hidden="true">미정</span>
+    <p><b>내일 채움</b></p>
+  </div>
+</section>
+
+<section aria-labelledby="pj">
+  <h2 id="pj">프로젝트</h2>
+  <p class="lead">미션 1부터 3까지 한 일입니다. 도장이 찍힌 칸은 내가 직접 확인하기 전의 초안입니다.</p>
+
+  <div class="ledger">
+
+    <article class="entry">
+      <div class="who">
+        <span class="m">미션 1</span>
+        <h3>고객 문의 분류와 답변 템플릿</h3>
+        <span class="seal sm" aria-label="초안 도장">초안</span>
+      </div>
+      <div class="what"><dl>
+        <dt>상황</dt><dd>서비스소개서를 공개하고 1주일이 지났다고 가정하고, 가상 문의 30건을 유형별로 나눠 답변 기준을 세웠습니다.</dd>
+        <dt>내가 판단한 것</dt><dd><ul>
+          <li>문의 유형을 5개로 정했습니다.</li>
+          <li>돈·계약·법률·보안·개인정보 문의 중 공개 정책으로 답할 수 없는 것은 담당자가 확인하게 했습니다.</li>
+          <li>광고성 문의도 넘기지 않고 자동 답변을 보내기로 했습니다.</li>
+        </ul></dd>
+        <dt>결과물</dt><dd>미션1/문의.md, 미션1/답변_템플릿.md, 업무일지/응대_매뉴얼.md<br><a href="https://moimnote-intro.vercel.app/" rel="noopener">서비스소개서</a><span class="note">웍큐 전용 소개서가 나오면 이 링크를 바꿉니다.</span></dd>
+        <dt>배운 점</dt><dd class="verdict">자동으로 답할 것과 사람이 확인할 것을 먼저 나눠야 답변 기준이 정해집니다.</dd>
+      </dl></div>
+    </article>
+
+    <article class="entry">
+      <div class="who">
+        <span class="m">미션 2</span>
+        <h3>운영 지표 5개와 문의 처리 흐름</h3>
+        <span class="seal sm" aria-label="초안 도장">초안</span>
+      </div>
+      <div class="what"><dl>
+        <dt>상황</dt><dd>문의 처리가 약속대로 되는지 숫자로 보려고, 매주 집계할 지표와 업무 흐름을 정했습니다. 수치는 가상 문의 기준의 연습용입니다.</dd>
+        <dt>내가 판단한 것</dt><dd><ul>
+          <li>모든 문의에 100% 답변하는 것을 원칙으로 두었습니다.</li>
+          <li>템플릿 처리율 기준을 95% 이상으로 정했습니다.</li>
+          <li>가상 문의를 나눈 비율이 실제 성과처럼 읽히는 부분을 지적해 고치게 했습니다.</li>
+        </ul></dd>
+        <dt>결과물</dt><dd>미션2/미션2.md<span class="note">지표 5개는 첫 응답 시간, 템플릿 처리율, 보류 해결률, 재문의율, 문의 기록 완료율입니다. 배포 주소는 없고, 4개 지표는 측정 전입니다.</span></dd>
+        <dt>배운 점</dt><dd class="verdict">지표는 기준 숫자보다 무엇을 재는지를 먼저 설명해야 읽는 사람이 이해합니다.</dd>
+      </dl></div>
+    </article>
+
+    <article class="entry">
+      <div class="who">
+        <span class="m">미션 3</span>
+        <h3>소개 페이지 MVP: FAQ와 문의 폼</h3>
+        <span class="seal sm" aria-label="초안 도장">초안</span>
+      </div>
+      <div class="what"><dl>
+        <dt>상황</dt><dd>소개 페이지에 FAQ와 문의 폼을 붙여, 정책으로 답할 수 있는 문의는 바로 해결되고 나머지는 담당자가 놓치지 않게 하는 구조를 만들었습니다.</dd>
+        <dt>내가 판단한 것</dt><dd><ul>
+          <li>MVP에서 고칠 것을 FAQ와 문의 폼 추가 하나로 정했습니다.</li>
+          <li>폼은 이메일, 문의 유형, 문의 내용 3칸으로 줄였습니다.</li>
+          <li>다국어, 채팅 위젯, 로그인, 결제는 이번에 하지 않기로 했습니다.</li>
+        </ul></dd>
+        <dt>결과물</dt><dd>미션3/MVP_요구사항.md, 미션3/Neon_설정.md, site/index.html, site/api/inquiry.js<br><a href="https://workq-site.vercel.app/" rel="noopener">workq-site.vercel.app</a><span class="note">문의 폼이 실제로 저장되는지는 확인 중입니다. 자동 발송과 담당자 알림은 아직 만들지 않았습니다.</span></dd>
+        <dt>배운 점</dt><dd class="verdict">화면에 접수됐다고 보이는 것과 실제로 저장되는 것은 별개라서, 저장을 확인해야 약속이 됩니다.</dd>
+      </dl></div>
+    </article>
+
+  </div>
+</section>
+
+<section aria-labelledby="svc">
+  <h2 id="svc">내 서비스 주소</h2>
+  <p class="lead">배포한 웍큐 소개 페이지입니다.</p>
+  <div class="addr">
+    <a href="https://workq-site.vercel.app/" rel="noopener">https://workq-site.vercel.app/</a>
+    <p>FAQ와 문의 폼이 있는 소개 페이지입니다. 폼 저장은 확인 중입니다.</p>
+  </div>
+</section>
+
+<section aria-labelledby="ct">
+  <h2 id="ct">연락처</h2>
+  <p class="lead">공개할 연락처를 정하면 아래 빈칸을 채웁니다.</p>
+  <dl class="contact">
+    <dt>이메일</dt><dd><span class="fill">직접 입력</span></dd>
+    <dt>그 밖의 링크</dt><dd><span class="fill">직접 입력</span></dd>
+  </dl>
+</section>
+</main>
+
+<footer>
+  <p>이 페이지는 초안입니다. 문의, 지표, 화면의 수치는 모두 연습용으로 지어낸 가상 데이터이며 실제 성과가 아닙니다. 도장이 찍힌 항목은 내가 직접 확인하기 전입니다.</p>
+</footer>
+
+</div>
+</body>
+</html>

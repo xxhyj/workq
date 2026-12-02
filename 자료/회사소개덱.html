@@ -1,0 +1,203 @@
+<!doctype html>
+<!-- 가상 데이터: 고객 이민희는 가상 페르소나입니다. 모든 내용은 자료 폴더와 보강_인터뷰.md에서만 가져왔고, 없는 내용은 '미정'·'확인 필요'로 표시했습니다. -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>웍큐 회사 소개</title>
+<style>
+:root{--navy:#1b2a4a;--blue:#2c5aa0;--line:#d9dee8;--mute:#5f6b87;--soft:#43506f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:min(1vw,1.7778vh)}
+body{background:#eceff4;font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif;color:var(--navy);min-height:100vh;display:flex;align-items:center;justify-content:center}
+.slide{display:none;flex-direction:column;width:100rem;height:56.25rem;background:#fff;padding:3.2rem 6rem 2.6rem;position:relative}
+.slide.on{display:flex}
+.hd{display:flex;justify-content:space-between;font-size:1.4rem;color:var(--mute);padding-bottom:1.1rem;border-bottom:1px solid var(--line)}
+.ft{display:flex;justify-content:space-between;font-size:1.3rem;color:var(--mute);border-top:1px solid var(--line);padding-top:1rem;margin-top:auto}
+.body{flex:1;display:flex;flex-direction:column;justify-content:center;min-height:0}
+.lab{font-size:1.5rem;color:var(--blue);font-weight:700}
+h1{font-size:4.4rem;line-height:1.35;font-weight:700;margin-top:.8rem}
+h2{font-size:3.6rem;line-height:1.35;font-weight:700;margin-top:.6rem}
+.rule{width:5rem;height:.35rem;background:var(--blue);margin:2rem 0}
+.p{font-size:2.1rem;line-height:1.8;color:var(--navy)}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3rem}
+.col{border-top:.35rem solid var(--navy);padding-top:1.2rem}
+.col b{display:block;font-size:2.1rem}
+.col span{display:block;font-size:1.8rem;line-height:1.55;color:var(--soft);margin-top:.5rem}
+.tbl{display:flex;flex-direction:column;margin-top:1.6rem}
+.row{display:grid;grid-template-columns:17rem minmax(0,1fr) 25rem;gap:2rem;padding:1.05rem 0;border-bottom:1px solid var(--line);align-items:center;font-size:1.85rem;line-height:1.5}
+.row.h{border-top:.25rem solid var(--navy);font-size:1.4rem;color:var(--mute);padding:.8rem 0}
+.row b{font-weight:700}
+.row small{font-size:1.4rem;color:var(--mute)}
+.row.last{border-bottom:.2rem solid var(--navy)}
+.split{display:grid;grid-template-columns:5fr 6fr;gap:6rem;align-items:center;flex:1;min-height:0}
+.tl{border-left:.2rem solid var(--navy);display:flex;flex-direction:column;gap:.4rem}
+.it{position:relative;padding:1.1rem 0 1.1rem 3rem}
+.it::before{content:"";position:absolute;left:-.8rem;top:1.7rem;width:1.3rem;height:1.3rem;border-radius:50%;background:#fff;border:.2rem solid var(--navy)}
+.it b{display:block;font-size:2.1rem}
+.it span{display:block;font-size:1.8rem;color:var(--soft);margin-top:.3rem;line-height:1.5}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:3rem;margin-top:3rem}
+.pair div{border-top:.2rem solid var(--navy);padding-top:1rem;font-size:1.8rem}
+.pair em{font-style:normal;display:block;font-size:1.4rem;color:var(--mute);margin-bottom:.3rem}
+.name{font-size:9rem;font-weight:700;line-height:1.1;margin:1.2rem 0 1rem}
+.mid{align-items:flex-start}
+.tag{font-size:1.3rem;color:var(--blue);border:1px solid var(--blue);padding:.1rem .8rem;margin-left:1rem;vertical-align:middle}
+.mine{margin-top:1.2rem;border-top:1px solid var(--line);padding-top:.8rem;font-size:1.4rem;color:var(--mute);line-height:1.9}
+.nav{position:fixed;right:1.5rem;bottom:1.2rem;display:flex;gap:.6rem;z-index:5}
+.nav button{font:inherit;font-size:1.8rem;width:4rem;height:4rem;border:1px solid var(--line);background:#fff;color:var(--navy);cursor:pointer;border-radius:.4rem}
+.nav button:hover{border-color:var(--navy)}
+@page{size:1280px 720px;margin:0}
+@media print{
+html{font-size:12.8px}
+body{background:#fff;display:block;min-height:0}
+.slide{display:flex;break-after:page;page-break-after:always;width:1280px;height:720px;overflow:hidden}
+.slide:last-child{break-after:auto;page-break-after:auto}
+.nav{display:none}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+
+<section class="slide on">
+<div class="hd"><span>웍큐 회사 소개</span><span>문제</span></div>
+<div class="body">
+<div class="lab">문제</div>
+<h1>반복 서류업무가<br>핵심 업무 시간을 빼앗아요</h1>
+<div style="height:5rem"></div>
+<div class="cols">
+<div class="col"><b>시간 관리</b><span>처리 지연으로 마감이 밀리고, 일과 생활의 균형이 무너져요</span></div>
+<div class="col"><b>사람 관계</b><span>야근이 잦고, 서류 오류와 지연으로 팀·거래처·기관과 갈등이 생겨요</span></div>
+<div class="col"><b>도구 분산</b><span>엑셀·이메일·PDF·사내 시스템을 따로따로 써요</span></div>
+<div class="col"><b>비용</b><span>반복되는 수작업에 인건비와 운영비가 계속 들어요</span></div>
+</div>
+</div>
+<div class="ft"><span>출처: 자료/고객페르소나.pdf</span><span>1 / 7</span></div>
+</section>
+
+<section class="slide">
+<div class="hd"><span>웍큐 회사 소개</span><span>고객</span></div>
+<div class="body">
+<div class="lab">고객<span class="tag">가상 페르소나</span></div>
+<h2>고객은 서류 반복에 지친 직장인이에요</h2>
+<div class="tbl">
+<div class="row h"><span>구분</span><span>내용</span><span>근거</span></div>
+<div class="row"><b>대표 고객</b><span>이민희(가상), 30세, 서울 거주 회사원, 독신, 연소득 4천만~5천만원 미만, ISTJ</span><small>슘페터_아이디어기획.pdf</small></div>
+<div class="row"><b>생활 방식</b><span>디지털노마드, 미니멀리즘, 언택트</span><small>고객페르소나.pdf</small></div>
+<div class="row"><b>원하는 것</b><span>인건비·운영비 절감, 핵심 업무 집중, 야근 스트레스 감소, 전문성 키우기</span><small>고객페르소나.pdf</small></div>
+<div class="row"><b>구매 방식</b><span>온라인 정기구독, 결제는 모바일·신용카드</span><small>고객페르소나.pdf</small></div>
+<div class="row last"><b>영향 큰 채널</b><span>소셜미디어가 가장 커요</span><small>고객페르소나.pdf</small></div>
+</div>
+</div>
+<div class="ft"><span>출처: 자료/고객페르소나.pdf, 자료/슘페터_아이디어기획.pdf</span><span>2 / 7</span></div>
+</section>
+
+<section class="slide">
+<div class="hd"><span>웍큐 회사 소개</span><span>해결</span></div>
+<div class="split">
+<div>
+<div class="lab">해결</div>
+<h2 style="font-size:3.8rem">서류를 올리면<br>AI가 정리하고<br>결과를 검증해<br>기록해요</h2>
+</div>
+<div class="tl">
+<div class="it"><b>업로드</b><span>서류와 엑셀 파일을 올려요</span></div>
+<div class="it"><b>추출·분류</b><span>AI가 필요한 정보를 뽑아 자동으로 분류해요</span></div>
+<div class="it"><b>검증</b><span>추출된 정보와 시스템 입력 결과를 확인해요</span></div>
+<div class="it"><b>기록</b><span>업무 과정을 정확히 기록으로 남겨요</span></div>
+</div>
+</div>
+<div class="ft"><span>출처: 자료/고객페르소나.pdf(고객 여정), 자료/아이디어기획.pdf</span><span>3 / 7</span></div>
+</section>
+
+<section class="slide">
+<div class="hd"><span>웍큐 회사 소개</span><span>경쟁과 차이</span></div>
+<div class="body">
+<div class="lab">경쟁과 차이</div>
+<h1>웍큐는 결과를 검증하고<br>기록으로 남겨요</h1>
+<div class="rule"></div>
+<p class="p" style="max-width:82%">다른 업무 자동화 서비스와 가장 다른 점은 <b>결과 검증·기록 기능</b>이에요. 고객 접근 전략으로 비용·보안·규제·AI 윤리·기존 시스템 연동도 공개해서 믿고 쓸 수 있게 해요.</p>
+<div class="pair">
+<div><em>경쟁 서비스 이름</em><b>확인 필요</b></div>
+<div><em>가격(구독료)</em><b>월 42,500원</b></div>
+</div>
+</div>
+<div class="ft"><span>출처: 자료/보강_인터뷰.md, 자료/고객페르소나.pdf(고객 접근 전략)</span><span>4 / 7</span></div>
+</section>
+
+<section class="slide">
+<div class="hd"><span>웍큐 회사 소개</span><span>이름 · 한 줄 소개</span></div>
+<div class="body mid">
+<div class="lab">이름 · 한 줄 소개</div>
+<div class="name">웍큐</div>
+<p class="p" style="font-size:2.8rem;font-weight:700">AI 기반 서류 및 행정 반복업무 자동화 서비스</p>
+<div style="height:4rem"></div>
+<div class="cols" style="grid-template-columns:repeat(3,minmax(0,1fr));width:100%">
+<div class="col"><b>수익성과 확장성</b><span>구독료(월 42,500원)와 기업용 라이선스로 매출을 만들어요</span></div>
+<div class="col"><b>브랜딩과 신뢰</b><span>업무 과정을 정확히 기록하고 AI 윤리를 반영해요</span></div>
+<div class="col"><b>공헌과 이미지</b><span>반복 서류 부담을 줄여 직장인이 핵심 업무에 집중하게 도와요</span></div>
+</div>
+</div>
+<div class="ft"><span>출처: 자료/슘페터_아이디어기획.pdf, 자료/아이디어기획.pdf</span><span>5 / 7</span></div>
+</section>
+
+<section class="slide">
+<div class="hd"><span>웍큐 회사 소개</span><span>지금 상태</span></div>
+<div class="body">
+<div class="lab">지금 상태</div>
+<h2>정리된 것과 아직 비어 있는 것</h2>
+<div class="tbl">
+<div class="row h"><span>항목</span><span>상태</span><span>근거</span></div>
+<div class="row"><b>아이디어·고객·고객 여정</b><span>정리 완료</span><small>자료 폴더 PDF 3개</small></div>
+<div class="row"><b>회사 소개 덱</b><span>이 문서</span><small>-</small></div>
+<div class="row"><b>소개 페이지</b><span>아직 없음 (만들 예정)</span><small>CLAUDE.md</small></div>
+<div class="row"><b>서비스 주소</b><span>https://moimnote-intro.vercel.app/</span><small>서비스소개서</small></div>
+<div class="row"><b>가격(구독료)</b><span>월 42,500원, 12개월 이용권 10% 할인</span><small>대표 결정</small></div>
+<div class="row last"><b>사용자 수·성과</b><span>확인 필요 (자료에 없음)</span><small>-</small></div>
+</div>
+</div>
+<div class="ft"><span>출처: 자료/보강_인터뷰.md, CLAUDE.md</span><span>6 / 7</span></div>
+</section>
+
+<section class="slide">
+<div class="hd"><span>웍큐 회사 소개</span><span>다음 할 일</span></div>
+<div class="split">
+<div>
+<div class="lab">다음 할 일</div>
+<h2 style="font-size:3.8rem">비어 있는 곳을<br>하나씩 채워요</h2>
+<p class="p" style="font-size:1.8rem;color:var(--mute);margin-top:1.4rem">순서는 미정</p>
+</div>
+<div class="tl">
+<div class="it"><b>서비스소개서 교체</b><span>웍큐 전용 소개서가 나오면 링크를 바꿔요</span></div>
+<div class="it"><b>기업용 라이선스 조건 정하기</b><span>개인 구독 가격은 정해졌고, 기업용 조건은 담당자가 안내해요</span></div>
+<div class="it"><b>경쟁 서비스 조사</b><span>비교할 서비스 이름부터 확인해요</span></div>
+<div class="it"><b>성과 숫자 확인</b><span>사용자 수 등은 자료에 없어서 확인이 필요해요</span></div>
+</div>
+</div>
+<div class="mine">내가 정한 것 3가지:<br>Claude가 틀렸던 것 1가지:<br>내가 직접 고친 곳:</div>
+<div class="ft"><span>출처: 자료/보강_인터뷰.md</span><span>7 / 7</span></div>
+</section>
+
+<div class="nav"><button id="prev" aria-label="이전 슬라이드">&lsaquo;</button><button id="next" aria-label="다음 슬라이드">&rsaquo;</button></div>
+
+<script>
+(function(){
+  var s=[].slice.call(document.querySelectorAll('.slide')),i=0;
+  function show(n){
+    i=Math.max(0,Math.min(s.length-1,n));
+    s.forEach(function(e,k){e.classList.toggle('on',k===i)});
+    try{history.replaceState(null,'','#'+(i+1))}catch(e){}
+  }
+  var h=parseInt(location.hash.slice(1),10);
+  if(h)show(h-1);
+  document.getElementById('prev').onclick=function(){show(i-1)};
+  document.getElementById('next').onclick=function(){show(i+1)};
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();show(i+1)}
+    else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();show(i-1)}
+    else if(e.key==='Home')show(0);
+    else if(e.key==='End')show(s.length-1);
+  });
+})();
+</script>
+</body>
+</html>

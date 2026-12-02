@@ -193,10 +193,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="field"><label for="body">문의 내용</label><textarea id="body" name="body" required></textarea></div>
 <p class="note" id="err" role="alert" style="color:#b3261e;display:none;margin:0 0 14px"></p>
 <button class="btn fill" type="submit">문의 보내기</button>
-<p class="note">입력하신 이메일은 문의 답변을 보내는 데 사용해요.</p>
-<p class="note"><span class="tag" style="margin-left:0">미리보기</span> 지금은 화면만 보여 드리는 단계예요. 문의는 아직 저장되지 않아요.</p>
-</form>
-<div class="done" id="done" role="status"><b>접수 화면 미리보기</b><span>접수 번호 <span id="qid"></span> · 24시간 안에 첫 답변을 드릴게요.</span><p class="note"><span class="tag" style="margin-left:0">미리보기</span> 화면만 보여 드리는 단계라, 이 문의는 저장되지 않았어요.</p></div>
+<p class="note">입력하신 이메일은 문의 답변을 보내는 데 사용해요.</p></form>
+<div class="done" id="done" role="status"><b>문의가 접수됐어요</b><span>접수 번호 <span id="qid"></span> · 24시간 안에 첫 답변을 드릴게요.</span></div>
 </div>
 </section>
 
@@ -207,17 +205,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </footer>
 
 <script>
-// 화면만 동작해요. 문의는 어디에도 저장되지 않아요(저장 연결은 미션3/Supabase_설정.md 순서로 나중에).
+// 문의는 /api/inquiry(site/api/inquiry.js)로 보내 Neon에 저장해요. 파일을 그냥 열면(배포 전) 보내기가 실패해요.
 document.getElementById('inquiry').addEventListener('submit',function(e){
   e.preventDefault();
-  var f=e.target,err=document.getElementById('err');
+  var f=e.target,err=document.getElementById('err'),btn=f.querySelector('button');
+  var show=function(m){err.textContent=m;err.style.display='block'};
   var ok=f.email.value.trim()&&/^\S+@\S+\.\S+$/.test(f.email.value)&&f.type.value&&f.body.value.trim();
-  if(!ok){err.textContent='이메일 형식과 문의 유형, 문의 내용을 확인해 주세요.';err.style.display='block';return}
-  err.style.display='none';
-  var d=new Date(),p=function(n){return String(n).padStart(2,'0')};
-  document.getElementById('qid').textContent='Q'+d.getFullYear()+p(d.getMonth()+1)+p(d.getDate())+'-'+p(d.getHours())+p(d.getMinutes())+p(d.getSeconds());
-  f.style.display='none';
-  document.getElementById('done').style.display='block';
+  if(!ok){show('이메일 형식과 문의 유형, 문의 내용을 확인해 주세요.');return}
+  err.style.display='none';btn.disabled=true;
+  fetch('/api/inquiry',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({email:f.email.value.trim(),type:f.type.value,body:f.body.value.trim()})})
+  .then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})
+  .then(function(d){
+    document.getElementById('qid').textContent=d.ref;
+    f.style.display='none';
+    document.getElementById('done').style.display='block';
+  })
+  .catch(function(){btn.disabled=false;show('문의를 보내지 못했어요. 잠시 뒤에 다시 시도해 주세요.')});
 });
 </script>
 
